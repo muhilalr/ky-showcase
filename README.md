@@ -93,31 +93,6 @@ lib/
 
 ---
 
-## 🔌 Menghubungkan ke API Nyata
-
-Ganti implementasi di `lib/utils/mock_api.dart`:
-
-```dart
-// Ganti MockApi.fetchProjects() dengan:
-import 'package:http/http.dart' as http;
-import 'dart:convert';
-
-static Future<List<ProjectModel>> fetchProjects() async {
-  final response = await http.get(
-    Uri.parse('https://kodingyuk.id/api/v1/showcase'),
-  );
-  if (response.statusCode == 200) {
-    final data = jsonDecode(response.body);
-    return (data['data'] as List)
-        .map((item) => ProjectModel.fromJson(item))
-        .toList();
-  }
-  throw Exception('Failed to load projects');
-}
-```
-
----
-
 ## 🎨 Design System
 
 | Token        | Value             | Keterangan       |
@@ -151,13 +126,3 @@ static Future<List<ProjectModel>> fetchProjects() async {
 | `shimmer`               | ^3.0.0  | Loading skeleton                  |
 
 ---
-
-## 🗺️ Roadmap (Fitur Lanjutan)
-
-- [ ] Integrasi Firebase / Odoo backend
-- [ ] Search bar dengan autocomplete
-- [ ] Sort by: Terbaru / Terpopuler
-- [ ] Share to WhatsApp langsung
-- [ ] Admin dashboard untuk upload karya
-- [ ] Halaman profil siswa
-- [ ] PWA support dengan offline mode
