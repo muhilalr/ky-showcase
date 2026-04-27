@@ -1,6 +1,6 @@
 # KY-Showcase Web Portal
 
-> **KodingYuk! Student Portfolio Gallery** — Platform galeri karya siswa yang interaktif dan profesional.
+> **Menampilkan portofolio karya terbaik siswa KodingYuk! (Scratch, Roblox, Python, dll) secara interaktif dan profesional sebagai alat marketing utama.**
 
 ---
 
@@ -93,36 +93,15 @@ lib/
 
 ---
 
-## 🎨 Design System
-
-| Token        | Value             | Keterangan       |
-| ------------ | ----------------- | ---------------- |
-| `primary`    | `#6C63FF`         | Electric violet  |
-| `secondary`  | `#FF6B6B`         | Coral red (like) |
-| `accent`     | `#43E97B`         | Neon green       |
-| `gold`       | `#FFD166`         | Master level     |
-| `bgDark`     | `#0F0F1A`         | Background utama |
-| Font Display | Space Grotesk     | Judul & angka    |
-| Font Body    | Plus Jakarta Sans | Teks & deskripsi |
-
-### Level Colors
-
-- 🌱 **Explorer** → `#43E97B` (Green)
-- ⚡ **Builder** → `#6C63FF` (Violet)
-- 🎮 **Creator** → `#FF6B6B` (Coral)
-- 🚀 **Master** → `#FFD166` (Gold)
-
----
-
 ## 📦 Dependencies
 
-| Package                 | Versi   | Kegunaan                          |
-| ----------------------- | ------- | --------------------------------- |
-| `provider`              | ^6.1.1  | State management                  |
-| `go_router`             | ^13.2.0 | Routing & clean URL               |
-| `cached_network_image`  | ^3.3.1  | Efisiensi loading gambar          |
-| `youtube_player_iframe` | ^5.1.1  | Embed YouTube video               |
-| `google_fonts`          | ^6.2.1  | Space Grotesk + Plus Jakarta Sans |
-| `shimmer`               | ^3.0.0  | Loading skeleton                  |
+| Package                 | Kegunaan                          |
+| ----------------------- | --------------------------------- |
+| `provider`              | State management                  |
+| `go_router`             | Routing & clean URL               |
+| `cached_network_image`  | Efisiensi loading gambar          |
+| `youtube_player_iframe` | Embed YouTube video               |
+| `google_fonts`          | Space Grotesk + Plus Jakarta Sans |
+| `shimmer`               | Loading skeleton                  |
 
 ---
